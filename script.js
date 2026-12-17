@@ -1,0 +1,4 @@
+const LANG_KEY="gpLanguage";
+function getLanguage(){return localStorage.getItem(LANG_KEY)||"en"}
+function applyLanguage(language){const lang=language==="kn"?"kn":"en";document.documentElement.lang=lang;document.body.classList.toggle("kn",lang==="kn");document.querySelectorAll("[data-en][data-kn]").forEach(node=>node.textContent=node.dataset[lang]);localStorage.setItem(LANG_KEY,lang)}
+document.addEventListener("DOMContentLoaded",()=>{const picker=document.getElementById("language");if(picker){picker.value=getLanguage();applyLanguage(picker.value);picker.addEventListener("change",()=>applyLanguage(picker.value))}else applyLanguage(getLanguage())});

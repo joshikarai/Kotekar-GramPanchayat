@@ -1,0 +1,1 @@
+@import url("style.css");.login-wrap{max-width:690px}.login-panel{padding:clamp(22px,5vw,42px)}.login-panel h1{font-size:clamp(32px,5vw,44px);margin:10px 0}.login-panel>p{color:var(--muted)}hr{border:0;border-top:1px solid var(--line);margin:25px 0}.login-panel h3{color:var(--green)}
